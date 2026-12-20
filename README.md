@@ -1,5 +1,9 @@
 # WING THIEF
 
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/Cloud-vvvvv/wing-thief/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/Cloud-vvvvv/wing-thief/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+
 **Steal a wing. It still wants to fly home.**
 
 Your plane has no wings of its own — so steal one from a bird. But the wing is alive: it remembers home and fights you every second. An ember wing dives for its volcano, a bat wing swoops back to its cave, an iron wing drags you down to the scrapyard, an albatross wing climbs for the open sea. Meanwhile the robbed owner chases behind you shouting **"MY WING!"** Wrestle the wing your way to score, chain steals, thread gold rings — then the twist: **GIVE IT BACK.** Return a wing to its owner and it forgives you, bringing **the whole flock to carry your wingless plane**. Steal for speed, return for rescue.
